@@ -1,0 +1,10 @@
+{
+  "name": "aiwatda-carousel",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "npx --yes hyperframes@0.6.7 preview",
+    "check": "npx --yes hyperframes@0.6.7 lint && npx --yes hyperframes@0.6.7 validate && npx --yes hyperframes@0.6.7 inspect",
+    "render": "npx --yes hyperframes@0.6.7 render"
+  }
+}

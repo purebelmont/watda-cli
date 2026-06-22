@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1080" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;700;900&display=swap" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"></script>
+    <style>
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { margin: 0; width: 1080px; height: 1080px; overflow: hidden; background: #0a0a0a; font-family: 'Noto Sans KR', 'Malgun Gothic', sans-serif; }
+      #root { position: relative; width: 1080px; height: 1080px; background: linear-gradient(160deg, #0f0f1a 0%, #0a0a0a 40%, #0d0d18 100%); }
+      #root::before { content: ''; position: absolute; inset: 0; background-image:
+        linear-gradient(rgba(0,240,255,0.03) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(0,240,255,0.03) 1px, transparent 1px);
+        background-size: 60px 60px; pointer-events: none; }
+      .clip { opacity: 0; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="7" data-width="1080" data-height="1080">
+
+      <div id="slide-cover" class="clip" data-start="0" data-duration="1" data-track-index="0"
+           style="position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:80px;">
+        <div style="font-size:20px;font-weight:700;color:#f0a500;letter-spacing:6px;margin-bottom:40px;">NOMADS</div>
+        <div style="font-size:72px;font-weight:900;color:#fff;text-align:center;line-height:1.2;margin-bottom:30px;">영상으로 매출을 바꿉니다</div>
+        <div style="font-size:32px;font-weight:400;color:#888;text-align:center;">노마즈컴퍼니를 소개합니다</div>
+        <div style="position:absolute;bottom:60px;font-size:22px;color:#555;letter-spacing:4px;">@nomadscompany</div>
+      </div>
+      <div id="slide-1" class="clip" data-start="1" data-duration="1" data-track-index="1"
+           style="position:absolute;inset:0;display:flex;flex-direction:column;padding:80px;">
+        <div style="display:flex;align-items:center;gap:16px;margin-bottom:40px;">
+          <div style="width:56px;height:56px;border-radius:50%;background:linear-gradient(135deg,#f0a500,#e04e1a);display:flex;align-items:center;justify-content:center;font-size:24px;font-weight:900;color:#fff;">01</div>
+          <div style="font-size:18px;font-weight:700;color:#f0a500;letter-spacing:4px;">NOMADS</div>
+        </div>
+        <div style="font-size:48px;font-weight:900;color:#fff;margin-bottom:30px;line-height:1.3;">우리는 누구인가</div>
+        <div style="font-size:30px;font-weight:400;color:#ccc;line-height:1.7;flex:1;white-space:pre-wrap;">울산 기반 B2B 영상 전문
+제작사 노마즈컴퍼니입니다
+기업의 성장을 영상으로 돕습니다</div>
+        <div style="margin-top:30px;padding:20px 32px;border:2px solid #00f0ff;border-radius:12px;display:inline-block;align-self:flex-start;">
+          <span style="font-size:28px;font-weight:700;color:#f0a500;">울산 영상 전문</span>
+        </div>
+      </div>
+      <div id="slide-2" class="clip" data-start="2" data-duration="1" data-track-index="2"
+           style="position:absolute;inset:0;display:flex;flex-direction:column;padding:80px;">
+        <div style="display:flex;align-items:center;gap:16px;margin-bottom:40px;">
+          <div style="width:56px;height:56px;border-radius:50%;background:linear-gradient(135deg,#f0a500,#e04e1a);display:flex;align-items:center;justify-content:center;font-size:24px;font-weight:900;color:#fff;">02</div>
+          <div style="font-size:18px;font-weight:700;color:#f0a500;letter-spacing:4px;">NOMADS</div>
+        </div>
+        <div style="font-size:48px;font-weight:900;color:#fff;margin-bottom:30px;line-height:1.3;">왜 영상인가</div>
+        <div style="font-size:30px;font-weight:400;color:#ccc;line-height:1.7;flex:1;white-space:pre-wrap;">소비자 91%가 영상 보유 기업을
+더 신뢰한다고 답했습니다
+텍스트 대비 기억률 6배 높습니다</div>
+        <div style="margin-top:30px;padding:20px 32px;border:2px solid #00f0ff;border-radius:12px;display:inline-block;align-self:flex-start;">
+          <span style="font-size:28px;font-weight:700;color:#f0a500;">신뢰도 91%</span>
+        </div>
+      </div>
+      <div id="slide-3" class="clip" data-start="3" data-duration="1" data-track-index="3"
+           style="position:absolute;inset:0;display:flex;flex-direction:column;padding:80px;">
+        <div style="display:flex;align-items:center;gap:16px;margin-bottom:40px;">
+          <div style="width:56px;height:56px;border-radius:50%;background:linear-gradient(135deg,#f0a500,#e04e1a);display:flex;align-items:center;justify-content:center;font-size:24px;font-weight:900;color:#fff;">03</div>
+          <div style="font-size:18px;font-weight:700;color:#f0a500;letter-spacing:4px;">NOMADS</div>
+        </div>
+        <div style="font-size:48px;font-weight:900;color:#fff;margin-bottom:30px;line-height:1.3;">이런 영상을 만듭니다</div>
+        <div style="font-size:30px;font-weight:400;color:#ccc;line-height:1.7;flex:1;white-space:pre-wrap;">기업 홍보 영상
+제품 소개 영상
+채용 브랜딩 영상까지</div>
+        <div style="margin-top:30px;padding:20px 32px;border:2px solid #00f0ff;border-radius:12px;display:inline-block;align-self:flex-start;">
+          <span style="font-size:28px;font-weight:700;color:#f0a500;">맞춤 제작</span>
+        </div>
+      </div>
+      <div id="slide-4" class="clip" data-start="4" data-duration="1" data-track-index="4"
+           style="position:absolute;inset:0;display:flex;flex-direction:column;padding:80px;">
+        <div style="display:flex;align-items:center;gap:16px;margin-bottom:40px;">
+          <div style="width:56px;height:56px;border-radius:50%;background:linear-gradient(135deg,#f0a500,#e04e1a);display:flex;align-items:center;justify-content:center;font-size:24px;font-weight:900;color:#fff;">04</div>
+          <div style="font-size:18px;font-weight:700;color:#f0a500;letter-spacing:4px;">NOMADS</div>
+        </div>
+        <div style="font-size:48px;font-weight:900;color:#fff;margin-bottom:30px;line-height:1.3;">우리의 강점</div>
+        <div style="font-size:30px;font-weight:400;color:#ccc;line-height:1.7;flex:1;white-space:pre-wrap;">기획부터 촬영 편집까지
+원스톱으로 진행합니다
+불필요한 비용을 줄여드립니다</div>
+        <div style="margin-top:30px;padding:20px 32px;border:2px solid #00f0ff;border-radius:12px;display:inline-block;align-self:flex-start;">
+          <span style="font-size:28px;font-weight:700;color:#f0a500;">원스톱 제작</span>
+        </div>
+      </div>
+      <div id="slide-5" class="clip" data-start="5" data-duration="1" data-track-index="5"
+           style="position:absolute;inset:0;display:flex;flex-direction:column;padding:80px;">
+        <div style="display:flex;align-items:center;gap:16px;margin-bottom:40px;">
+          <div style="width:56px;height:56px;border-radius:50%;background:linear-gradient(135deg,#f0a500,#e04e1a);display:flex;align-items:center;justify-content:center;font-size:24px;font-weight:900;color:#fff;">05</div>
+          <div style="font-size:18px;font-weight:700;color:#f0a500;letter-spacing:4px;">NOMADS</div>
+        </div>
+        <div style="font-size:48px;font-weight:900;color:#fff;margin-bottom:30px;line-height:1.3;">이런 분께 필요합니다</div>
+        <div style="font-size:30px;font-weight:400;color:#ccc;line-height:1.7;flex:1;white-space:pre-wrap;">홈페이지에 넣을 영상이 필요한 대표님
+제품을 영상으로 보여주고 싶은 분
+회사 이미지를 높이고 싶은 분</div>
+        <div style="margin-top:30px;padding:20px 32px;border:2px solid #00f0ff;border-radius:12px;display:inline-block;align-self:flex-start;">
+          <span style="font-size:28px;font-weight:700;color:#f0a500;">지금 시작하세요</span>
+        </div>
+      </div>
+      <div id="slide-cta" class="clip" data-start="6" data-duration="1" data-track-index="6"
+           style="position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:80px;">
+        <div style="font-size:56px;font-weight:900;color:#fff;text-align:center;margin-bottom:40px;line-height:1.3;">팔로우하고 영상 제작 꿀팁 받아가세요</div>
+        <div style="padding:20px 60px;background:linear-gradient(135deg,#f0a500,#e04e1a);border-radius:50px;margin-bottom:40px;">
+          <span style="font-size:32px;font-weight:700;color:#fff;">팔로우</span>
+        </div>
+        <div style="font-size:28px;font-weight:700;color:#f0a500;">@nomadscompany</div>
+      </div>
+    </div>
+    <script>
+      window.__timelines = window.__timelines || {};
+      const tl = gsap.timeline({ paused: true });
+      tl.set("#slide-cover", { opacity: 1 }, 0);
+      tl.set("#slide-cover", { opacity: 0 }, 1);
+      tl.set("#slide-1", { opacity: 1 }, 1);
+      tl.set("#slide-1", { opacity: 0 }, 2);
+      tl.set("#slide-2", { opacity: 1 }, 2);
+      tl.set("#slide-2", { opacity: 0 }, 3);
+      tl.set("#slide-3", { opacity: 1 }, 3);
+      tl.set("#slide-3", { opacity: 0 }, 4);
+      tl.set("#slide-4", { opacity: 1 }, 4);
+      tl.set("#slide-4", { opacity: 0 }, 5);
+      tl.set("#slide-5", { opacity: 1 }, 5);
+      tl.set("#slide-5", { opacity: 0 }, 6);
+      tl.set("#slide-cta", { opacity: 1 }, 6);
+      window.__timelines["main"] = tl;
+    </script>
+  </body>
+</html>

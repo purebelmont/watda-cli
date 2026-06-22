@@ -1,0 +1,26 @@
+# --- secrets: NEVER commit ---
+config.json
+
+# dependencies / build
+node_modules/
+*.zip
+
+# generated media & previews (large, regenerable)
+previews/
+carousel-project/snapshots/
+source/
+videos/
+output/
+*.mp4
+*.mp3
+*.wav
+*.srt
+*.ass
+
+# python
+__pycache__/
+*.pyc
+
+# os
+.DS_Store
+Thumbs.db

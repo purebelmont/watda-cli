@@ -1,0 +1,37 @@
+{
+  "ulsanwatda": {
+    "A_다가가기_30%": [
+      { "id": 1, "topic": "길거리에서 모르는 여자한테 말 거는 법", "summary": "자연스럽게 첫 마디 꺼내는 3단계", "status": "done" },
+      { "id": 2, "topic": "인스타 DM 첫 메시지 답장 오는 법", "summary": "읽씹 안 당하는 DM의 공통점", "status": "pending" },
+      { "id": 3, "topic": "소개팅 첫 만남 30분이 전부다", "summary": "골든타임에 분위기 주도하는 법", "status": "pending" },
+      { "id": 4, "topic": "카톡 연락 텀 얼마나 띄워야 할까", "summary": "너무 빠르지도 느리지도 않은 중간 지점", "status": "pending" },
+      { "id": 5, "topic": "우연을 가장한 만남 만드는 법", "summary": "다시 마주칠 기회를 자연스럽게 설계", "status": "pending" },
+      { "id": 6, "topic": "술자리 옆자리 여자에게 말 거는 타이밍", "summary": "분위기 읽고 상황별 접근법", "status": "pending" }
+    ],
+    "B_여자심리해석_25%": [
+      { "id": 7, "topic": "바빠요 하면서 연락은 한다 무슨 신호", "summary": "거절인지 밀당인지 해석법", "status": "pending" },
+      { "id": 8, "topic": "여자가 먼저 연락하는 진짜 이유", "summary": "별거 아닌 척 보내는 카톡의 속마음", "status": "pending" },
+      { "id": 9, "topic": "여자가 SNS 스토리로 보내는 신호들", "summary": "특정인 의식한 업로드 구별법", "status": "pending" },
+      { "id": 10, "topic": "좋아하는 남자 앞에서 하는 행동 TOP 5", "summary": "무의식적 호감 신호 모음", "status": "pending" },
+      { "id": 11, "topic": "우리 그냥 친구하자의 진짜 의미", "summary": "완전 거절인지 기회 있는지 판단법", "status": "pending" }
+    ],
+    "C_매력올리기_15%": [
+      { "id": 12, "topic": "말투 하나로 매력 2배 올리는 법", "summary": "목소리 톤 속도 끊는 타이밍", "status": "pending" },
+      { "id": 13, "topic": "첫 만남에서 기억에 남는 남자 되는 법", "summary": "인상 남기는 한 방 만드는 기술", "status": "pending" },
+      { "id": 14, "topic": "남자 자기관리 어디서부터 시작할까", "summary": "피부 체형 옷 세 가지만 잡아도 달라짐", "status": "pending" }
+    ],
+    "D_썸연애운영_10%": [
+      { "id": 15, "topic": "절대 먼저 고백하면 안 되는 타이밍", "summary": "분위기 전 고백이 역효과 나는 이유", "status": "pending" },
+      { "id": 16, "topic": "카톡 대화 안 끊기게 만드는 대화법", "summary": "상대가 더 얘기하고 싶게 만드는 구조", "status": "pending" }
+    ],
+    "E_실수경고_10%": [
+      { "id": 17, "topic": "남자들이 가장 많이 하는 실수 3가지", "summary": "잘 보이려다 멀어지는 흔한 패턴", "status": "pending" },
+      { "id": 18, "topic": "여자가 별로야 결론 내리는 결정적 순간", "summary": "한번 찍히면 되돌리기 힘든 비호감 행동", "status": "done" }
+    ],
+    "F_나르시시즘_10%": [
+      { "id": 19, "topic": "네 전 여친이 나르시시스트였던 신호들", "summary": "사랑이 아니라 통제였다는 걸 알아채는 법", "status": "pending" },
+      { "id": 20, "topic": "나르시시스트에게 빠지는 남자의 특징", "summary": "왜 자꾸 같은 유형한테 끌리는지 심리 분석", "status": "pending" },
+      { "id": 21, "topic": "회색돌기법 나르시시스트를 무력화하는 법", "summary": "감정 반응을 차단해서 상대의 통제를 끊는 심리 전략", "status": "done" }
+    ]
+  }
+}

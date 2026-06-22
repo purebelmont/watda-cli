@@ -1,0 +1,40 @@
+{
+  "_comment": "Copy this file to config.json and fill in your own API keys. config.json is gitignored and must never be committed.",
+  "anthropic_api_key": "sk-ant-...",
+  "elevenlabs_api_key": "sk_...",
+  "fal_key": "...",
+  "google_api_key": "AIza...",
+  "together_api_key": "tgp_v1_...",
+  "together_model": "black-forest-labs/FLUX.1-schnell",
+  "channels": {
+    "ulsanwatda": {
+      "voice_id": "your-elevenlabs-voice-id",
+      "voice_name": "Brian - Deep, Resonant and Comforting",
+      "language": "ko",
+      "description": "연애심리/연애 팁",
+      "source_dir": "../ulsanwatda/source",
+      "output_dir": "../ulsanwatda/videos"
+    },
+    "englishwatda": {
+      "voice_id": "your-elevenlabs-voice-id",
+      "voice_name": "Brian - Deep, Resonant and Comforting",
+      "language": "ko",
+      "description": "영어로 외국인과 연애/소통하는 법 — flirty English expressions",
+      "source_dir": "../englishwatda/source",
+      "output_dir": "../englishwatda/videos",
+      "voice_speed": 1,
+      "style_preset": "english_rotate",
+      "image_provider": "together"
+    },
+    "aiwatda": {
+      "voice_id": "your-elevenlabs-voice-id",
+      "voice_name": "Brian - Deep, Resonant and Comforting",
+      "language": "ko",
+      "description": "AI 뉴스/튜토리얼",
+      "source_dir": "../aiwatda/source",
+      "output_dir": "../aiwatda/videos"
+    }
+  },
+  "elevenlabs_model": "eleven_multilingual_v2",
+  "subtitle_style": "FontName=NanumGothic,FontSize=18,PrimaryColour=&H00FFFFFF,OutlineColour=&H00000000,BackColour=&H00000000,Outline=3,Shadow=2,Bold=1,MarginV=500,Alignment=2"
+}

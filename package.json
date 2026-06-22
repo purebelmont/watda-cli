@@ -1,0 +1,12 @@
+{
+  "name": "watda-cli",
+  "version": "1.0.0",
+  "description": "Content automation for watda channels",
+  "type": "module",
+  "bin": {
+    "watda": "./cli.js"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.39.0"
+  }
+}
